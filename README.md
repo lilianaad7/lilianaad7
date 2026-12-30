@@ -9,13 +9,8 @@
 ### 🚀 Tecnologías
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,flask,html,css,js,mysql,git" />
+<img src="https://skillicons.dev/icons?i=python,flask,html,css,js,Kotlin,mysql,git" />
 </p>
 
 ---
 
-### 📊 Estadísticas
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=TUUSUARIO&show_icons=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TUUSUARIO)
