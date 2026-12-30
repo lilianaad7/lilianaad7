@@ -9,7 +9,7 @@
 ### 🚀 Tecnologías
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,flask,html,css,js,Kotlin,mysql,git" />
+<img src="https://skillicons.dev/icons?i=python,flask,html,css,js,mysql,git" />
 </p>
 
 ---
